@@ -64,6 +64,6 @@ On update page you can udate any post you have made and edit its the title(post 
 [[https://github.com/ika25/NotePad/blob/master/wiki%20pictures/UdatePost.png|alt=octocat]]
 
 ## Delete Function
-When you want to delete post you press delete button and click pop up window promt ok if you sure you want to delete or cancel if dont want to delete post.
+When you want to delete post you click delete button and click pop up window promt ok if you sure you want to delete or cancel if dont want to delete post.
 
 [[https://github.com/ika25/NotePad/blob/master/wiki%20pictures/DeleteFunction.png|alt=octocat]]
