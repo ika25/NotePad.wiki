@@ -12,6 +12,8 @@ The following wiki provides a description of my application and its features.
 * Create Page
 * Update Page
 * Delete Function
+* How i woul improve this app
+* References
 
 ## NPM packages installed
 1. express handles the request and response cycle.
@@ -67,3 +69,20 @@ On update page you can udate any post you have made and edit its the title(post 
 When you want to delete post you click delete button and click pop up window promt ok if you sure you want to delete or cancel if dont want to delete post.
 
 [[https://github.com/ika25/NotePad/blob/master/wiki%20pictures/DeleteFunction.png|alt=octocat]]
+
+## How i woul improve this app
+To make this app more powerful I would have add smart login system with protected routes. I would add login page where user needs to enter name and password. Password would’ve been sent back to server if the password entered by user matches the password stored in our server then we can authenticate that user, what this means is that we can generate a token in our server send as response to our react app then this token will be stored in the browser session storage.so idea here is only people who know the password will be able to login for this we would use JWT based authentication system which is the industry standard.
+
+## References 
+* learnonline
+* https://getbootstrap.com/docs/4.5/getting-started/introduction/
+* https://docs.npmjs.com/cli/install
+* https://www.mongodb.com/cloud/atlas
+* https://mongoosejs.com/docs/deprecations.html
+* https://www.postman.com/
+* https://www.youtube.com/
+* https://www.youtube.com/watch?v=HuXBuXf52vA
+* https://www.youtube.com/watch?v=35BSnmTbjlE&t=3470s
+* https://www.youtube.com/watch?v=-56x56UppqQ
+* https://www.youtube.com/watch?v=t5n07Ybz7yI
+* https://stackoverflow.com/
