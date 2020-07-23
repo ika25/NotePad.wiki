@@ -6,11 +6,29 @@ The following wiki provides a description of my application and its features.
 
 ## Table of Content
 
+* NPM packages installed 
 * Application Setup
 * HomePage
 * Create Page
 * Update Page
 * Delete Function
+
+## NPM packages installed
+1. express handles the request and response cycle.
+
+2. mongoose makes it really easy to interact with mongo DB.
+
+3. Cors – without we would get an error so browser will show you the error because of cors is cross origin resource sharing.
+
+4. BodyParser- when client and server communicate they will be communicating using the JSON data that data will be send in the request board.if we don’t have bodyParser that data will not be passed as a jvascript object.
+
+5. nodemon -is required to continiusly run node application.
+
+6. dotenv-will let  us use environment variables.
+
+7. Slugify – will take the title of the post that you will create and remove the spaces.so for example my-first-post will be used as the identifier to post.slugify will generate unique slugs.
+
+8. axios is http client, wou could use FETCH which doesn’t neeed to be installed it comes with browser by default, but as I did research axios is quite popular now days so im going to try to use it.
 
 ##  Application Setup
 Download/Clone the repository and open cmd in the root folder of the project. install the required project dependencies by typing the command:
@@ -28,5 +46,24 @@ Once the server is running you can then start the client. This should be done ba
 
 The application should then launch in your default browser on localhost:3000
 
+
 ## Home Page
 Home page contains front layout of the app where you can see notes that have been added, we manually click on note topic that we choose and read more details about it.
+
+[[https://github.com/ika25/NotePad/blob/master/wiki%20pictures/HomePage.png|alt=octocat]]
+
+## Create Page
+Create page is where we can create new post/topics. create page has 3 input boxes where users can enter the title(post title),content(write something) and user name(your name).
+
+[[https://github.com/ika25/NotePad/blob/master/wiki%20pictures/CreatePost.png|alt=octocat]]
+
+
+## Update Page
+On update page you can udate any post you have made and edit its the title(post title),content(write something) and user name(your name).
+
+[[https://github.com/ika25/NotePad/blob/master/wiki%20pictures/UdatePost.png|alt=octocat]]
+
+## Delete Function
+When you want to delete post you press delete button and click pop up window promt ok if you sure you want to delete or cancel if dont want to delete post.
+
+[[https://github.com/ika25/NotePad/blob/master/wiki%20pictures/DeleteFunction.png|alt=octocat]]
